@@ -10,6 +10,10 @@
 
 This repository contains solutions for all **four problems** discussed during the GCO live event. Each problem is solved with full consideration of the constraints specified during the session.
 
+## OUTPUT
+<img width="1489" height="742" alt="image" src="https://github.com/user-attachments/assets/9df61110-c231-4a93-88c1-a5a385c6fad7" />
+
+
 ## Problem 1 – Encrypted Coordinates
 
 ### Problem Statement
@@ -158,10 +162,5 @@ Return:
 | 3       | Security Grid Clusters                | 5      |
 | 4       | String Transformation (Length, Paths) | 2, 2   |
 
-## Notes
-
-*   All problems strictly adhere to **event constraints**
-*   Logic was validated against edge cases discussed during the GCO session
-*   Source code for all solutions is included in this repository as required
 
 
